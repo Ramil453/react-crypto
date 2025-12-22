@@ -1,0 +1,93 @@
+.header {
+	height: 70px;
+	background: #e93434;
+	color: #fff;
+	position: fixed;
+	width: 100%;
+	z-index: 10;
+}
+
+.ul-list {
+	height: 70px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.middle-side,
+.right-side {
+	display: flex;
+	gap: 20px;
+}
+
+.logo {
+	font-size: 25px;
+	font-weight: 800;
+}
+
+.middle-side > li {
+	height: 35px;
+	display: flex;
+	align-items: center;
+	padding-right: 20px;
+	font-size: 17px;
+	cursor: pointer;
+	transition: .3s all;
+}
+
+.middle-side > li:hover {
+	transform: scale(1.050);
+}
+
+.middle-side > li:nth-child(1),
+.middle-side > li:nth-child(2) {
+	border-right: 2px solid #ffffff32;
+}
+
+.auth-btn {
+	border: 1.5px solid #ff8888;
+	border-radius: 20px;
+	font-size: 15px;
+	color: #fff;
+	padding: 10px 20px;
+	background: transparent;
+	transition: .3s all;
+}
+
+.auth-btn:hover {
+	background: #ff8888;
+}
+
+@media (max-width: 900px) {
+	.logo {
+		font-size: 21px;
+	}
+	.middle-side > li {
+		height: 20px;
+		font-size: 14px;
+	}
+	.right-side {
+		gap: 10px;
+	}
+	.auth-btn {
+		padding: 5px 10px;
+	}
+}
+
+@media (max-width: 700px) {
+	.middle-side {
+		display: none;
+	}
+}
+
+@media (max-width: 400px) {
+  .header, .ul-list {
+    height: 50px;
+  }
+	.logo {
+		font-size: 18px;
+	}
+	.auth-btn {
+		font-size: 12px;
+	}
+}

@@ -1,0 +1,177 @@
+.footer {
+	height: 100vh;
+	width: 100%;
+	background: linear-gradient(to bottom, #f2f6f8, #fefefe);
+}
+
+.footer-wrapper {
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	gap: 200px;
+}
+
+.fast-reg-wrapper,
+.contacts-wrapper {
+	width: 50%;
+}
+
+.fast-reg-block {
+	background: #fff;
+	padding: 36px 42px;
+}
+
+.reg-block-title {
+	font-size: 27px;
+	font-weight: 700;
+	margin-bottom: 26px;
+	color: #2b2929;
+}
+
+.reg-block-description {
+	font-size: 13px;
+	font-weight: 400;
+	color: #9a9a9a;
+	margin-bottom: 38px;
+}
+
+.reg-block-input {
+	width: 100%;
+	height: 46px;
+	border: 1px solid #97979759;
+	border-radius: 4px;
+	padding: 16px;
+	margin-bottom: 21px;
+}
+
+.reg-block-btn {
+	width: 100%;
+	height: 50px;
+	background: #e81212;
+	border-radius: 4px;
+	font-size: 21px;
+	font-weight: 500;
+}
+
+.reg-block-btn:hover {
+	background: #e81212c3;
+}
+
+/* Contact */
+
+.contact-block {
+	width: 100%;
+}
+
+.contact-block-title {
+	font-size: 41px;
+	font-weight: 700;
+	margin-bottom: 20px;
+	color: #2b2929;
+}
+
+.contact-block-description {
+	font-size: 13px;
+	font-weight: 400;
+	color: #858585;
+	margin-bottom: 20px;
+}
+
+.risk-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	margin-bottom: 30px;
+}
+
+.connection-title {
+	font-size: 20px;
+	font-weight: 700;
+	color: #2b2929;
+	margin-bottom: 10px;
+}
+
+.connection-email {
+	font-size: 15px;
+	font-weight: 500;
+	color: #ef0000;
+	margin-bottom: 20px;
+}
+
+.connection-socials {
+	display: flex;
+	gap: 20px;
+}
+
+.social {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+/* Contact */
+
+@media (max-width: 1300px) {
+	.footer-wrapper {
+		gap: 100px;
+	}
+}
+
+@media (max-width: 1200px) {
+	.footer-wrapper {
+		gap: 50px;
+	}
+}
+
+@media (max-width: 1000px) {
+	.footer {
+		padding: 30px 0;
+	}
+	.footer-wrapper {
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+	}
+	.fast-reg-wrapper {
+		width: 100%;
+		border: 1px solid #eaeaea;
+	}
+	.contacts-wrapper {
+		width: 100%;
+	}
+	.contact-block-title {
+		font-size: 36px;
+	}
+}
+
+@media (max-width: 510px) {
+	.reg-block-title {
+		font-size: 22px;
+		margin-bottom: 10px;
+	}
+	.reg-block-description {
+		font-size: 11px;
+		margin-bottom: 20px;
+	}
+	.reg-block-input {
+		height: 40px;
+		margin-bottom: 16px;
+	}
+	.reg-block-btn {
+		height: 40px;
+		font-size: 16px;
+	}
+	.contact-block-title {
+		font-size: 28px;
+	}
+}
+
+@media (max-width: 400px) {
+	.contact-block-title {
+		font-size: 22px;
+	}
+	.connection-socials {
+		flex-direction: column;
+		gap: 5px;
+	}
+}

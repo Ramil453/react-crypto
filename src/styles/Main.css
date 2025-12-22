@@ -1,0 +1,508 @@
+/* Main content */
+
+.background-image {
+	background-image: url('../../public/images/dark-blue-grunge-cement-wall-mural-texture-plain.png');
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	width: 100%;
+	height: 100vh;
+	color: #fff;
+	position: relative;
+	z-index: 1;
+}
+
+.main-content-elements {
+	height: 100vh;
+	display: flex;
+	gap: 80px;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.main-content-title {
+	font-size: 48px;
+	font-weight: 700;
+}
+
+.main-content-btn {
+	width: 260px;
+	height: 65px;
+	border-radius: 33px;
+	background: #e93434;
+	font-size: 26px;
+	transition: .3s all;
+}
+
+.main-content-btn:hover {
+	transform: translateY(-5px);
+}
+
+.btc-background-image {
+	position: absolute;
+	top: 50px;
+	right: 0;
+	z-index: -1;
+	background-image: url('../../public/images/Bitmap.png');
+	background-position: center;
+	mix-blend-mode: lighten;
+	width: 1058px;
+	height: 100%;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+/* Main content */
+
+/* Agreement */
+
+.agreement-section {
+	position: relative;
+	z-index: 1;
+	background: #fff;
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.agreement-info {
+	width: 50%;
+}
+
+.company-name {
+	font-size: 48px;
+	font-weight: 800;
+	margin-bottom: 23px;
+}
+
+.agreement-text {
+	font-size: 14px;
+	line-height: 20px;
+	color: #767676;
+	font-weight: 400;
+	margin-bottom: 20px;
+}
+
+.agreement-btn {
+	width: 170px;
+	height: 35px;
+	border-radius: 16px;
+	color: #414141;
+	font-size: 14px;
+	font-weight: 400;
+	margin-bottom: 60px;
+	transition: .3s all;
+}
+
+.agreement-btn:hover {
+	background: #414141;
+	color: #f0f0f0
+}
+
+.agreement-section-block {
+	display: flex;
+	gap: 50px;
+	align-items: start;
+}
+
+.agreement-file {
+	display: flex;
+	align-items: center;
+	gap: 17px;
+}
+
+.agreement-download-button {
+	font-size: 14px;
+	font-weight: 500;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.agreement-calculate {
+	width: 40%;
+}
+
+.calculate-title {
+	font-size: 33px;
+	font-weight: 700;
+	text-align: center;
+	padding-bottom: 30px;
+	margin-bottom: 30px;
+	border-bottom: 1px solid #97979736;
+}
+
+.range-inputs {
+	display: flex;
+	flex-direction: column;
+}
+
+.label-text {
+	font-size: 14px;
+	font-weight: 400;
+	color: #888888;
+}
+
+.input-counter {
+	font-size: 35px;
+	font-weight: 800;
+	margin: 7px 0;
+}
+
+.input-counter::placeholder {
+	color: #020202d4;
+}
+
+.range-input-wrapper:nth-child(1) {
+	margin-bottom: 30px;
+}
+
+.range-input-wrapper:nth-child(2) {
+	margin-bottom: 60px;
+}
+
+.range-input[type='range'] {
+	-webkit-appearance: none;
+	width: 100%;
+	background: #e93434;
+	height: 8px;
+	border-radius: 5px;
+}
+
+.range-input[type='range']::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 7px;
+	height: 15px;
+	background: #8e4444;
+	cursor: pointer;
+}
+
+.calculate-result {
+	width: 100%;
+	height: 130px;
+	background: #ff3535;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.result {
+	font-size: 51px;
+	font-weight: 800;
+	color: #fff;
+}
+
+.calculate-result-text {
+	font-size: 14px;
+	font-weight: 400;
+	color: #fb8888;
+	text-align: center;
+}
+
+.registration-block {
+	height: 75px;
+	background: #332f2f;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 21px;
+	font-weight: 600;
+	color: #bcbcbc;
+	cursor: pointer;
+	transition: .3s all;
+}
+
+.registration-block:hover {
+	background: #414141;
+}
+
+/* Agreement */
+
+/* Company info */
+
+.company-info-section {
+	height: 100vh;
+	width: 100%;
+	background: linear-gradient(to bottom, #f2f6f8, #fefefe);
+	display: flex;
+	align-items: center;
+}
+
+.company-info-cards {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.company-info-title {
+	font-size: 41px;
+	font-weight: 700;
+	text-align: center;
+	padding-top: 60px;
+	margin-bottom: 10px;
+	color: #2b2929;
+}
+
+.company-info-description {
+	font-size: 14px;
+	font-weight: 400;
+	text-align: center;
+	color: #969696;
+	margin-bottom: 20px;
+}
+
+.info-card {
+	width: 33%;
+	height: 277px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+	padding: 0 50px;
+	transition: 0.5s all;
+}
+
+.info-card:nth-child(1),
+.info-card:nth-child(2) {
+	border-bottom: 1px solid #eaeaea;
+	border-right: 1px solid #eaeaea;
+}
+
+.info-card:nth-child(3) {
+	border-bottom: 1px solid #eaeaea;
+}
+
+.info-card:nth-child(4),
+.info-card:nth-child(5) {
+	border-right: 1px solid #eaeaea;
+}
+
+.info-card:hover {
+	background: #fff;
+	box-shadow: 0px 2px 40px rgba(0, 0, 0, 0.150869);
+}
+
+.card-icon {
+	height: 60px;
+	width: 60px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 100%;
+	background: #e81212;
+}
+
+.card-title {
+	font-size: 18px;
+	font-weight: 700;
+	color: #1a1a1a;
+	text-align: center;
+}
+
+.card-description {
+	font-size: 13px;
+	font-weight: 400;
+	color: #949494;
+	text-align: center;
+}
+
+/* Company info */
+
+@media (max-width: 1300px) {
+	.btc-background-image {
+		width: 850px;
+	}
+}
+
+@media (max-width: 1150px) {
+	.btc-background-image {
+		width: 750px;
+	}
+	.calculate-result {
+		height: 100px;
+	}
+	.result {
+		font-size: 36px;
+	}
+	.registration-block {
+		height: 55px;
+		font-size: 18px;
+		font-weight: 500;
+	}
+}
+
+@media (max-width: 1000px) {
+	.btc-background-image {
+		display: none;
+		opacity: 0.5;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+	}
+	.main-content-elements {
+		align-items: center;
+		gap: 40px;
+	}
+	.main-content-title {
+		font-size: 64px;
+		text-align: center;
+	}
+	.company-info-section {
+		height: 100%;
+	}
+	.info-card {
+		width: 350px;
+	}
+	.info-card:nth-child(2) {
+		border-right: none;
+	}
+	.info-card:nth-child(3) {
+		border-right: 1px solid #eaeaea;
+	}
+	.info-card:nth-child(4) {
+		border-right: none;
+		border-bottom: 1px solid #eaeaea;
+	}
+}
+
+@media (max-width: 950px) {
+	.company-name {
+		font-size: 36px;
+	}
+	.agreement-file-img {
+		display: none;
+	}
+	.calculate-title {
+		font-size: 28px;
+	}
+}
+
+@media (max-width: 900px) {
+	.main-content-title {
+		font-size: 52px;
+	}
+	.main-content-btn {
+		width: 210px;
+		height: 50px;
+		font-size: 22px;
+	}
+}
+
+@media(max-width: 778px) {
+	.company-info-section {
+		padding: 20px 0;
+	}
+	.company-info-description {
+		margin-bottom: 0;
+	}
+	.company-info-title {
+		padding: 0;
+		font-size: 36px;
+	}
+	.info-card {
+		width: 90%;
+		height: 240px;
+		padding: 0 10px;
+		border: none !important;
+	}
+	.info-card:not(:last-child) {
+		border-bottom: 1px solid #eaeaea !important;
+
+	}
+}
+
+@media (max-width: 730px) {
+	.btc-background-image {
+		display: block;
+		opacity: 0.5;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+	}
+	.main-content-title {
+		font-size: 44px;
+	}
+	.result {
+		font-size: 32px;
+	}
+	.calculate-result-text {
+		font-size: 12px;
+	}
+	.registration-block {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 600px) {
+	.main-content-elements {
+		gap: 20px;
+	}
+	.main-content-title {
+		font-size: 44px;
+	}
+	.main-content-btn {
+		width: 170px;
+		height: 40px;
+		font-size: 18px;
+	}
+	.agreement-section {
+		display: block;
+		height: 100%;
+		padding: 50px 0;
+	}
+	.agreement-info {
+		width: 100%;
+		margin-bottom: 30px;
+	}
+	.agreement-btn {
+		margin-bottom: 30px;
+	}
+	.agreement-calculate {
+		width: 100%;
+	}
+	.calculate-title {
+		padding-top: 30px;
+		border-top: 1px solid #97979736;
+	}
+}
+
+@media(max-width: 400px) {
+	.agreement-section {
+		padding: 30px 0;
+	}
+	.company-name {
+		font-size: 28px;
+	}
+	.agreement-file {
+		gap: 10px;
+	}
+	.agreement-pdf-img {
+		width: 40px;
+		height: 40px;
+	}
+	.calculate-title {
+		padding: 20px 0;
+		font-size: 21px;	
+	}
+	.input-counter {
+		font-size: 25px;
+		margin: 3px 0;
+	}
+	.calculate-result {
+		height: 70px;
+	}
+	.result {
+		font-size: 26px;
+	}
+	.calculate-result-text {
+		font-size: 8px;
+	}
+	.registration-block {
+		font-size: 11px;
+		height: 40px;
+	}
+}
