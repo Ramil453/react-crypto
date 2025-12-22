@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/react-crypto/static/css/main.3da0f102.css",
+    "main.js": "/react-crypto/static/js/main.771b6ce9.js",
+    "static/js/488.6d8e8395.chunk.js": "/react-crypto/static/js/488.6d8e8395.chunk.js",
+    "static/media/Bitmap.png": "/react-crypto/static/media/Bitmap.fdfcf48219d0cb034232.png",
+    "static/media/dark-blue-grunge-cement-wall-mural-texture-plain.png": "/react-crypto/static/media/dark-blue-grunge-cement-wall-mural-texture-plain.d48f6cd90c3a593ca2b2.png",
+    "index.html": "/react-crypto/index.html",
+    "main.3da0f102.css.map": "/react-crypto/static/css/main.3da0f102.css.map",
+    "main.771b6ce9.js.map": "/react-crypto/static/js/main.771b6ce9.js.map",
+    "488.6d8e8395.chunk.js.map": "/react-crypto/static/js/488.6d8e8395.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3da0f102.css",
+    "static/js/main.771b6ce9.js"
+  ]
+}
